@@ -1,5 +1,5 @@
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=61DAFB&center=true&vCenter=true&width=500&lines=Frontend+Developer%2C+Juyeon+Bae;Next.js+%7C+React+%7C+TypeScript;Always+learning%2C+always+building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=61DAFB&center=true&vCenter=true&width=500&lines=Developer%2C+Juyeon+Bae;Next.js+%7C+React+%7C+TypeScript;Always+learning%2C+always+building" alt="Typing SVG" />
 </h3>
 
 <p align="center">
